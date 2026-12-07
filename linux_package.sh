@@ -5,7 +5,7 @@ set -e
 BASE=$(grep -E '^version:' pubspec.yaml | sed -E 's/version:\s*([0-9]+\.[0-9]+\.[0-9]+).*/\1/')
 BASE=${BASE:-0.5.0}
 version=${1:-$BASE}
-package_name="Rouletinium"
+package_name="rouletinium"
 maintainer="Łukasz Plich <l.plich@skeletonek.com>"
 url="https://www.skeletonek.com/apps/rouletinium"
 
@@ -18,7 +18,7 @@ run_fpm() {
   fpm \
     -s dir \
     -t "$1" \
-    -p "build/${package_name}-${version}-Linux_x64.${file_ext}" \
+    -p "build/${package_name^}-${version}-Linux_x64.${file_ext}" \
     --force \
     --name ${package_name} \
     --version "${version}" \
@@ -33,7 +33,7 @@ run_fpm() {
 }
 
 run_fpm deb
-cp "build/${package_name}-${version}-Linux_x64.deb" "build/rouletinium.deb"
+cp "build/${package_name^}-${version}-Linux_x64.deb" "build/rouletinium.deb"
 run_fpm rpm
 run_fpm pacman
 
