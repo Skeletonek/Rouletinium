@@ -1,3 +1,9 @@
+### 1.0.1
+- Updated the Flutter SDK to version 3.47.9
+- Updated the Dart SDK to version 3.13.7
+- Fixed winner popup blocking roulette taps when hidden
+- Changed package naming during build to comply with standards
+
 ### 1.0.0
 - Updated the Flutter SDK to version 3.47.2
 - Updated the Dart SDK to version 3.13.2
