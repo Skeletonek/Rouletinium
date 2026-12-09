@@ -5,7 +5,7 @@
 #   - Inno Setup installed; `iscc` on PATH, or set $env:ISCC to its path.
 #
 # Usage:
-#   powershell -File windows\windows_package.ps1 [-Version 0.5.0]
+#   powershell -File windows\windows_package.ps1 [-Version 1.0.1]
 
 param(
     [string]$Version
@@ -22,7 +22,8 @@ if (-not $Version) {
     if ($line -match 'version:\s*(\d+\.\d+\.\d+)') {
         $Version = $Matches[1]
     } else {
-        $Version = '0.5.0'
+        Write-Error 'Could not parse version from pubspec.yaml'
+        exit 1
     }
 }
 

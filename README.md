@@ -38,11 +38,12 @@ The **web** version is published at [rouletinium.skeletonek.com](https://rouleti
 - **Android** (APK)
   ```bash
   fvm flutter build apk --release
+  ./android_package.sh          # copies the APK to build/ as Rouletinium-<version>-Android.apk
   ```
-- **Linux** (deb / rpm / pacman + Flatpak)
+- **Linux** (deb / rpm / pacman / tar.xz + Flatpak)
   ```bash
   fvm flutter build linux --release
-  ./linux_package.sh            # packages into build/ and copies build/rouletinium.deb for the Flatpak step
+  ./linux_package.sh            # packages all Linux formats into build/
   ```
 - **Windows** (Inno Setup installer)
   ```powershell
