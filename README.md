@@ -45,7 +45,7 @@ The **web** version is published at [rouletinium.skeletonek.com](https://rouleti
   fvm flutter build linux --release
   ./linux_package.sh            # packages all Linux formats into build/
   ```
-- **Windows** (Inno Setup installer)
+- **Windows** (Inno Setup installer + portable .zip)
   ```powershell
   fvm flutter build windows --release
   powershell -File windows\windows_package.ps1
