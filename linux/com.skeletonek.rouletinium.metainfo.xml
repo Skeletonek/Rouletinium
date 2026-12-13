@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.skeletonek.rouletinium</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0</project_license>
+  <name>Rouletinium</name>
+  <summary>Spin a customizable roulette to pick a random winner</summary>
+  <description>
+    <p>Rouletinium is a roulette application built with Flutter. Create your own fields with custom text and colors, spin the wheel and let it pick a winner at random.</p>
+    <p>Custom roulettes can be saved for later use, and the interface is available in English and Polish.</p>
+  </description>
+  <developer>
+    <name>Skeletonek</name>
+  </developer>
+  <update_contact>mail@skeletonek.com</update_contact>
+  <url type="homepage">https://www.skeletonek.com/apps/rouletinium</url>
+  <url type="bugtracker">https://gitlab.com/Skeletonek/Rouletinium/-/issues</url>
+  <url type="vcs-browser">https://gitlab.com/Skeletonek/Rouletinium</url>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.1" date="2026-12-09">
+      <description>
+        <p>Fixed the winner popup blocking roulette taps when hidden; changed package naming during build to comply with standards.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-08-31">
+      <description>
+        <p>Added custom roulette field colors, saving custom roulettes, a winner toast popup, localization with a Polish translation and a built-in update checker.</p>
+      </description>
+    </release>
+  </releases>
+</component>

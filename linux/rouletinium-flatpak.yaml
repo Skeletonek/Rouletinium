@@ -18,6 +18,7 @@ modules:
       - install -Dm644 icon128.png /app/share/icons/hicolor/128x128/apps/com.skeletonek.rouletinium.png
       - install -Dm644 icon64.png /app/share/icons/hicolor/64x64/apps/com.skeletonek.rouletinium.png
       - install -Dm644 rouletinium-flatpak.desktop /app/share/applications/com.skeletonek.rouletinium.desktop
+      - install -Dm644 com.skeletonek.rouletinium.metainfo.xml /app/share/metainfo/com.skeletonek.rouletinium.metainfo.xml
       - bsdtar -xf rouletinium.deb data.tar.gz
       - bsdtar -xf data.tar.gz
       - ls -alh
@@ -30,6 +31,8 @@ modules:
         path: ../build/rouletinium.deb
       - type: file
         path: ../linux/rouletinium-flatpak.desktop
+      - type: file
+        path: ../linux/com.skeletonek.rouletinium.metainfo.xml
       - type: file
         path: ../media/logo/icon256.png
       - type: file

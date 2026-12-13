@@ -8,7 +8,7 @@ if [[ -z "$version" ]]; then
   exit 1
 fi
 package_name="rouletinium"
-maintainer="Łukasz Plich <l.plich@skeletonek.com>"
+maintainer="Łukasz Plich <mail@skeletonek.com>"
 url="https://www.skeletonek.com/apps/rouletinium"
 
 bundle="build/linux/x64/release/bundle"
